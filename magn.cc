@@ -35,8 +35,6 @@ main(){
 	Mostra_Matrice(tabella);
 }
 
-/*tutta questa roba inspiegabilmente funziona anche se tabella non è una variabile globale MA FUNZIONA 
-(update, allocazione di memoria) in caso non funzioni inserire il codice nel main*/
 void Matrice_Random(int tab[k][k]){
 	double x;
 	srand((unsigned) time(NULL));
